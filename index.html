@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dufrenne — Développeur Web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="follower"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="logo">DFR<em>.</em></a>
+  <div class="nav-center">
+    <span class="nav-status"><span class="status-dot"></span>Disponible · Douala</span>
+  </div>
+  <ul class="nav-r">
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="burger" id="burger" aria-label="menu">
+    <span></span><span></span>
+  </button>
+</nav>
+<div class="drawer" id="drawer">
+  <a href="#about"   onclick="closeDrawer()">About</a>
+  <a href="#work"    onclick="closeDrawer()">Work</a>
+  <a href="#contact" onclick="closeDrawer()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-text">DEV</div>
+  <div class="hero-layout">
+    <div class="hero-left">
+      <p class="hero-kicker">Yann Dufrenne — Développeur Full-Stack</p>
+      <h1 class="hero-title">
+        <span class="ht-line">Bienvenue !!</span>
+        <span class="ht-line italic">Cher</span>
+        <span class="ht-line">Visiteur <mark>!!</mark></span>
+      </h1>
+      <div class="hero-ctas">
+        <a href="#work" class="cta-main">Voir mon travail</a>
+        <a href="#contact" class="cta-sec">Parlons →</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card">
+        <div class="hc-label">Stack principal</div>
+        <div class="hc-items">
+          <span>HTML</span><span>CSS</span><span>MySQL</span>
+          <span>Python</span><span>PHP</span><span>LINUX</span>
+        </div>
+        <div class="hc-divider"></div>
+        <div class="hc-row"><span class="hc-num">1+</span><span class="hc-txt">ans d'expérience</span></div>
+        <div class="hc-row"><span class="hc-num">0+</span><span class="hc-txt">projets livrés</span></div>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="hs-line"></div>
+        <span>scroll</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ticker">
+    <div class="ticker-track">
+      <span>HTML</span><em>✦</em><span>CSS</span><em>✦</em>
+      <span>MySQL</span><em>✦</em><span>JavaScript</span><em>✦</em>
+      <span>Python</span><em>✦</em><span>LINUX</span><em>✦</em>
+      <span>HTML</span><em>✦</em><span>PAW</span><em>✦</em>
+      <span>GraphQL</span><em>✦</em><span>JAVA</span><em>✦</em>
+      <span>HTML</span><em>✦</em><span>CSS</span><em>✦</em>
+      <span>JavaScript</span><em>✦</em><span>MySQL</span><em>✦</em>
+      <span>Python</span><em>✦</em><span>PostgreSQL</span><em>✦</em>
+      <span>LINUX</span><em>✦</em><span>PAW</span><em>✦</em>
+      <span>GraphQL</span><em>✦</em><span>Tailwind</span><em>✦</em>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-index">
+      <span class="idx-num">01</span>
+      <span class="idx-label">À propos</span>
+    </div>
+    <div class="about-photo">
+      <div class="photo-frame">
+        <div class="photo-initials">YD</div>
+        <div class="photo-tag">Yann Dufrenne</div>
+      </div>
+    </div>
+    <div class="about-text">
+      <h2 class="s-title">Un développeur qui pense <em>comme un designer.</em></h2>
+      <p>Basé à Douala, je construis des applications web qui ne se contentent pas de fonctionner — elles <strong>impressionnent</strong>. Chaque projet est une opportunité de pousser les limites du possible.</p>
+      <p>1 ans d'expérience entre startups et clients grands comptes. J'aime les <strong>problèmes complexes</strong>, les <strong>interfaces soignées</strong> et le code qui se lit comme de la prose.</p>
+      <div class="about-nums">
+        <div class="an-item"><b>02+</b><span>Projets</span></div>
+        <div class="an-item"><b>02+</b><span>Clients</span></div>
+        <div class="an-item"><b>∞</b><span>Café</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="work-header">
+    <div class="about-index">
+      <span class="idx-num">02</span>
+      <span class="idx-label">Projets</span>
+    </div>
+    <h2 class="s-title">Ce que j'ai <em>construit.</em></h2>
+  </div>
+  <div class="work-list">
+    <div class="wk-item" data-num="01">
+      <div class="wk-meta">
+        <div class="wk-tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>PAW</span></div>
+        <a href="#" class="wk-link">↗</a>
+      </div>
+      <div class="wk-body">
+        <h3>Medicare Central</h3>
+        <p>Site complet pour la gestion des visites medicales</p>
+      </div>
+      <div class="wk-visual wv-1">
+        <div class="wv-code">
+          <div><span class="k">const</span> <span class="v">cart</span> = <span class="f">useCart</span>()</div>
+          <div><span class="k">await</span> <span class="v">stripe</span>.<span class="f">checkout</span>(cart)</div>
+        </div>
+      </div>
+    </div>
+    <div class="wk-item" data-num="02">
+      <div class="wk-meta">
+        <div class="wk-tags"><span>MySQL</span><span>PHP</span><span>LINUX</span></div>
+        <a href="#" class="wk-link">↗</a>
+      </div>
+      <div class="wk-body">
+        <h3>Base de donnée étudiants</h3>
+        <p>Machine virtuelle Linux avec base de donnée MySQL - création d'une table étudiants et formulaire web pour enregistrer nom et âge directement en base.</p>
+      </div>
+      <div class="wk-visual wv-2">
+        <div class="wv-code">
+          <div><span class="k">const</span> [data] = <span class="f">useRealtime</span>()</div>
+          <div>&lt;<span class="v">Chart</span> data={data} live /&gt;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-top">
+    <div class="about-index">
+      <span class="idx-num">03</span>
+      <span class="idx-label">Contact</span>
+    </div>
+    <h2 class="s-title giant">Travaillons<br><em>ensemble.</em></h2>
+    <a href="mailto:kouemegniyann90@gmail.com" class="mail-link">kouemegniyann90@gmail.com</a>
+  </div>
+  <div class="contact-bottom">
+    <div class="contact-infos">
+      <div class="ci-row"><span>📍</span><div><strong>Lieu</strong>Ndogbong, Douala · Remote OK</div></div>
+      <div class="ci-row"><span>💼</span><div><strong>Dispo</strong>Missions freelance ouvertes</div></div>
+      <div class="ci-row"><span>⚡</span><div><strong>Réponse</strong>Sous 24h garanties</div></div>
+    </div>
+    <div class="contact-form">
+      <div class="cf-row">
+        <div class="cf-group"><input type="text"  placeholder="Nom"   id="inp-name"/></div>
+        <div class="cf-group"><input type="email" placeholder="Email" id="inp-email"/></div>
+      </div>
+      <div class="cf-group"><input type="text" placeholder="Sujet" id="inp-subject"/></div>
+      <div class="cf-group"><textarea placeholder="Votre message..." id="inp-msg"></textarea></div>
+      <button class="cta-main full" id="sendBtn">Envoyer le message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="f-name">Yann Dufrenne</span>
+  <span class="f-mid">© 2026 — Fait avec passion</span>
+  <div class="f-socials">
+    <a href="https://github.com/Dufrenne-saa">GitHub</a>
+    <a href="https://www.linkedin.com/in/yann-kouemegni-a6a9773bb?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
+    <a href="#">X</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
